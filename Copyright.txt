@@ -1,0 +1,9 @@
+SYRU BOT V2
+
+Development and distribution branding: SAYAN RHUSTAN
+Bot identity: SYRU
+Project version: 2.0.0
+WhatsApp: Message 404.! SAYAN RHUSTAN OS on WhatsApp — https://wa.me/48699540823
+
+Copyright and license notices for upstream and third-party components remain
+applicable as provided in LICENSE and THIRD_PARTY_NOTICES.md.
