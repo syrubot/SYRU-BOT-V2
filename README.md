@@ -82,12 +82,12 @@ Before starting, make sure you have:
 Open a terminal in the folder where you want the project, then run:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/SYRU-BOT-V2.git
+git https://github.com/syrubot/SYRU-BOT-V2.git
 cd SYRU-BOT-V2
 npm install
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username and use the exact repository URL.
+Replace `syrubot` with your GitHub username and use the exact repository URL.
 
 ## ✦ Start
 
